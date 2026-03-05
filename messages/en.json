@@ -1,0 +1,161 @@
+{
+  "common": {
+    "learnMore": "Learn more",
+    "contact": "Contact",
+    "requestConsultation": "Request consultation",
+    "freeConsultation": "Free consultation",
+    "watchVideo": "Watch video",
+    "discoverSolutions": "Discover solutions",
+    "exploreCaseStudies": "Explore case studies",
+    "aboutUs": "About us",
+    "scheduleAppointment": "Schedule appointment",
+    "sendRequest": "Send request",
+    "exploreDigitalThread": "Explore digital thread",
+    "freeConsultationCall": "Free consultation call"
+  },
+  "nav": {
+    "services": "Services",
+    "solutions": "Solutions",
+    "about": "About",
+    "references": "References"
+  },
+  "hero": {
+    "badge": "Digital Transformation with AI",
+    "title": "AI-powered",
+    "titleHighlight": "Automation",
+    "titleEnd": "for your product development.",
+    "subtitle": "As experts in PLM, CAD, and AI, we develop customized automation solutions that revolutionize your engineering processes and create measurable value.",
+    "whitepaper": "Whitepaper",
+    "whitepaperTitle": "PLM Automation for Beginners",
+    "caseStudy": "Case Study",
+    "caseStudyTitle": "AI Integration in CAD Workflows",
+    "aiAutomation": "AI & Automation",
+    "plmConsulting": "PLM Consulting",
+    "cadOptimization": "CAD Optimization"
+  },
+  "services": {
+    "title": "More value through intelligent automation",
+    "subtitle": "With AVYMA solutions, you reduce complexity and friction in product development, creating sustainable benefits for quality, revenue, and innovation.",
+    "optimizeProcesses": "Optimize processes",
+    "reduceCosts": "Reduce costs",
+    "improveQuality": "Improve quality",
+    "driveInnovation": "Drive innovation",
+    "customerExperience": "Customer experience",
+    "optimizeProcessesDesc": "Overcome process complexity with intelligent solutions for configuration management, variant control, and technical documentation.",
+    "reduceCostsDesc": "Transform your development processes with a digital foundation that minimizes friction and drives cost savings across the entire value chain.",
+    "improveQualityDesc": "Exceed quality expectations with an enterprise-wide approach where everyone contributes to continuous quality improvement.",
+    "driveInnovationDesc": "Innovate faster with a digital foundation that supports collaborative product development and parallel work.",
+    "customerExperienceDesc": "Delight customers through differentiated product and service offerings with AI-powered innovation and optimized service."
+  },
+  "solutions": {
+    "badge": "Our Solutions",
+    "title": "Expertise for your digital transformation",
+    "subtitle": "From strategic consulting to technical implementation – we accompany you on the entire path of digitalization.",
+    "plm": {
+      "title": "PLM Consulting",
+      "description": "Strategic consulting and implementation of Product Lifecycle Management systems. From requirements analysis to go-live.",
+      "feature1": "Process Analysis & Optimization",
+      "feature2": "System Selection & Implementation",
+      "feature3": "Data Migration",
+      "feature4": "Change Management"
+    },
+    "cad": {
+      "title": "CAD Optimization",
+      "description": "Maximize the efficiency of your CAD environment through automated workflows, standardization, and intelligent templates.",
+      "feature1": "CAD Automation",
+      "feature2": "Templates & Standards",
+      "feature3": "Integration & Interfaces",
+      "feature4": "Performance Optimization"
+    },
+    "ai": {
+      "title": "AI Automation",
+      "description": "Custom AI solutions for intelligent automation. From analysis to implementation of tailored systems.",
+      "feature1": "AI Potential Analysis",
+      "feature2": "Custom AI Solutions",
+      "feature3": "ML Integration",
+      "feature4": "Predictive Analytics"
+    },
+    "cta": "Do you have a specific project in mind?"
+  },
+  "digitalThread": {
+    "title": "Digital Thread: Enabler of Digital Transformation",
+    "subtitle": "At AVYMA, we understand the value of product data and the business opportunities it enables when used strategically across the entire value chain. We connect people, processes, and technology into a seamless digital ecosystem.",
+    "findSolution": "Find the right solution for your role",
+    "engineering": "Engineering",
+    "transformation": "Transformation",
+    "manufacturing": "Manufacturing",
+    "excellence": "Excellence",
+    "service": "Service",
+    "optimization": "Optimization",
+    "enterprise": "Enterprise",
+    "leadership": "Leadership"
+  },
+  "references": {
+    "title": "Brands that trust us",
+    "subtitle": "Leading manufacturing companies rely on AVYMA for their digital transformation. Become part of our success story.",
+    "technologyPartners": "Technology Partners",
+    "testimonial1": "AVYMA revolutionized our PLM processes. The AI-powered automation reduced our development time by 40%.",
+    "testimonial2": "The integration of CAD and PLM by AVYMA fundamentally improved our collaboration. A real game-changer.",
+    "testimonial3": "With AVYMA, we were able to fully automate our manufacturing documentation. Excellent consulting and implementation."
+  },
+  "about": {
+    "title": "Committed to your success",
+    "subtitle1": "Our customers rely on our",
+    "highlight": "best-in-class solutions",
+    "subtitle2": ", our open software philosophy, our extensive partner network, and our deep industry expertise to drive digital transformation across the entire product lifecycle.",
+    "subtitle3": "As a German consulting company, we understand the specific requirements of the DACH region and offer tailored solutions that perfectly fit your processes.",
+    "yearsExperience": "Years of experience",
+    "projectsCompleted": "Projects completed",
+    "satisfiedCustomers": "Satisfied customers",
+    "region": "Region",
+    "certified": "Certified"
+  },
+  "contact": {
+    "badge": "Contact us",
+    "title": "Ready for your digital transformation?",
+    "subtitle": "Let's discuss your challenges together and find the perfect solution for your company. Our experts are available to help you at any time.",
+    "form": {
+      "title": "Request now",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "company": "Company",
+      "email": "Email",
+      "interest": "Interest",
+      "selectOption": "Please select...",
+      "plmConsulting": "PLM Consulting",
+      "cadOptimization": "CAD Optimization",
+      "aiAutomation": "AI Automation",
+      "other": "Other",
+      "message": "Message",
+      "messagePlaceholder": "Briefly describe your project...",
+      "privacyNote": "By submitting, you agree to our",
+      "privacyPolicy": "Privacy Policy",
+      "privacyNoteEnd": "."
+    }
+  },
+  "footer": {
+    "howCanWeHelp": "How can we help you?",
+    "supportPortal": "Support Portal",
+    "contactExpert": "Contact an expert",
+    "training": "Training",
+    "joinCommunity": "Join community",
+    "discover": "Discover AVYMA",
+    "aboutAvyma": "About AVYMA",
+    "services": "Services",
+    "solutions": "Solutions",
+    "careers": "Careers",
+    "leadership": "Leadership",
+    "news": "News",
+    "partners": "Partners",
+    "events": "Events",
+    "locations": "Locations",
+    "blog": "Blog",
+    "allRightsReserved": "All rights reserved.",
+    "imprint": "Imprint",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookie Settings",
+    "german": "Deutsch",
+    "english": "English"
+  }
+}
